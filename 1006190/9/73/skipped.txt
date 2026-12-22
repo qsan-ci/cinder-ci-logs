@@ -1,0 +1,84 @@
+cinder_tempest_plugin.rbac.v3.test_volume_actions.ProjectReaderTests.test_extend_volume[id-4d721c58-2f6f-4857-8f4f-0664d5f7bf49]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020261 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_actions.ProjectReaderTests.test_reserve_volume[id-d2c13bf9-267a-4a71-be5c-391f22e9b433]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020261 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_actions.ProjectReaderTests.test_retype_volume[id-4675295a-7c72-4b04-8a43-03d7c88ab6bf]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020261 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_actions.ProjectReaderTests.test_unreserve_volume[id-725d85cf-96b2-4338-98f4-2f468099c4ed]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020261 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_actions.ProjectReaderTests.test_update_volume_readonly[id-3beecd52-e314-40d8-875d-a0e7db8dd88f]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020261 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_types.VolumeTypesAdminTests.test_show_default_volume_type[id-93886ad8-5cd0-4def-8b0e-40418e55050d]
+    reason: Skipped until bug: https://launchpad.net/bugs/2016402 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_types.VolumeTypesMemberTests.test_show_default_volume_type[id-2e990c61-a2ea-4a01-a2dc-1f483c934e8d]
+    reason: Skipped until bug: https://launchpad.net/bugs/2016402 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_types.VolumeTypesReaderTests.test_list_volume_types[id-e8a438f9-e9c1-4f3f-8ae3-ad80ee02cd6a]
+    reason: Skipped until bug: https://launchpad.net/bugs/2016402 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_types.VolumeTypesReaderTests.test_show_default_volume_type[id-aceab52a-c503-4081-936e-b9df1c31046d]
+    reason: Skipped until bug: https://launchpad.net/bugs/2016402 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volume_types.VolumeTypesReaderTests.test_show_volume_type_detail[id-7ea28fc2-ce5a-48c9-8d03-31c2826fe566]
+    reason: Skipped until bug: https://launchpad.net/bugs/2016402 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volumes.ProjectReaderTests.test_create_volume[id-3d87f960-6210-45f5-b70b-679d67a4e17e]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020113 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volumes.ProjectReaderTests.test_delete_volume[id-4fd4dce8-ed8a-4f05-8aac-da99858b563d]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020113 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volumes.ProjectReaderTests.test_set_bootable_volume[id-9970b57d-8d5d-460e-931b-28a112df81e0]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020113 is resolved.
+cinder_tempest_plugin.rbac.v3.test_volumes.ProjectReaderTests.test_update_volume[id-cda92972-7213-4fa0-bc14-ab012dc95931]
+    reason: Skipped until bug: https://launchpad.net/bugs/2020113 is resolved.
+setUpClass (cinder_tempest_plugin.api.volume.admin.test_consistencygroups.ConsistencyGroupsV2Test)
+    reason: Cinder consistency group feature disabled
+setUpClass (cinder_tempest_plugin.api.volume.admin.test_volume_backup.VolumesBackupsTest)
+    reason: Cinder backup feature disabled
+setUpClass (cinder_tempest_plugin.api.volume.admin.test_volume_replication.VolumeReplicationTest)
+    reason: Volume replication feature disabled
+setUpClass (cinder_tempest_plugin.api.volume.admin.test_volume_replication_negative.VolumeReplicationNegativeTest)
+    reason: Volume replication feature disabled
+setUpClass (cinder_tempest_plugin.api.volume.test_multiple_volume_from_resource.CreateVolumesFromBackupTest)
+    reason: Cinder backup feature disabled
+setUpClass (cinder_tempest_plugin.api.volume.test_volume_backup.VolumesBackupsTest)
+    reason: Cinder backup feature disabled
+setUpClass (cinder_tempest_plugin.scenario.test_encrypted_volume_transfer.TransferEncryptedVolumeTest)
+    reason: Barbican is required
+setUpClass (cinder_tempest_plugin.scenario.test_volume_concurrency.ConcurrentVolumeActionsTest)
+    reason: Concurrency tests are disabled.
+setUpClass (cinder_tempest_plugin.scenario.test_volume_replication.VolumeReplicationTest)
+    reason: Volume replication feature disabled
+setUpClass (tempest.api.compute.admin.test_live_migration.LiveAutoBlockMigrationV225Test)
+    reason: LiveAutoBlockMigrationV225Test skipped as live-migration is not available
+setUpClass (tempest.api.compute.admin.test_live_migration.LiveMigrationTest)
+    reason: LiveMigrationTest skipped as live-migration is not available
+setUpClass (tempest.api.compute.admin.test_live_migration.LiveMigrationWithoutHostTest)
+    reason: LiveMigrationWithoutHostTest skipped as live-migration is not available
+setUpClass (tempest.api.volume.admin.test_encrypted_volumes_extend.EncryptedVolumesExtendAttachedTest)
+    reason: Attached encrypted volume extend is disabled.
+setUpClass (tempest.api.volume.admin.test_multi_backend.VolumeMultiBackendTest)
+    reason: Cinder multi-backend feature disabled
+setUpClass (tempest.api.volume.admin.test_snapshot_manage.SnapshotManageAdminTest)
+    reason: Manage snapshot tests are disabled
+setUpClass (tempest.api.volume.admin.test_volume_retype.VolumeRetypeWithMigrationTest)
+    reason: Cinder multi-backend feature disabled
+setUpClass (tempest.api.volume.admin.test_volumes_backup.VolumesBackupsAdminTest)
+    reason: Cinder backup feature disabled
+setUpClass (tempest.api.volume.test_volumes_backup.VolumesBackupsTest)
+    reason: Cinder backup feature disabled
+setUpClass (tempest.api.volume.test_volumes_backup.VolumesBackupsV39Test)
+    reason: Cinder backup feature disabled
+setUpClass (tempest.api.volume.test_volumes_extend.VolumesExtendAttachedTest)
+    reason: Attached volume extend is disabled.
+setUpClass (tempest.scenario.test_volume_backup_restore.TestVolumeBackupRestore)
+    reason: Backup is not enable.
+setUpClass (tempest.scenario.test_volume_migrate_attached.TestVolumeMigrateRetypeAttached)
+    reason: Cinder multi-backend feature disabled
+tempest.api.compute.admin.test_volume_swap.TestVolumeSwap.test_volume_swap[id-1769f00d-a693-4d67-a631-6a3496773813,slow]
+    reason: Skipped until bug: https://launchpad.net/bugs/2112187 is resolved.
+tempest.api.compute.admin.test_volumes_negative.UpdateMultiattachVolumeNegativeTest.test_multiattach_rw_volume_update_failure[id-7576d497-b7c6-44bd-9cc5-c5b4e50fec71,negative,volume]
+    reason: Skipped until bug: https://launchpad.net/bugs/2112187 is resolved.
+tempest.api.compute.admin.test_volumes_negative.VolumesAdminNegativeTest.test_update_attached_volume_with_nonexistent_volume_in_body[id-7dcac15a-b107-46d3-a5f6-cb863f4e454a,negative]
+    reason: Skipped until bug: https://launchpad.net/bugs/2112187 is resolved.
+tempest.api.compute.volumes.test_attach_volume.AttachVolumeMultiAttachTest.test_boot_from_multiattach_volume_direct_lun[id-bfe61d6e-767a-4f93-9de8-054355536475,image]
+    reason: hw_scsi_model=virtio-scsi not set on image
+tempest.api.compute.volumes.test_attach_volume.AttachVolumeMultiAttachTest.test_boot_with_multiattach_volume_direct_lun[id-07eb6686-571c-45f0-9d96-446b120f1121,image]
+    reason: hw_scsi_model=virtio-scsi not set on image
+tempest.api.volume.test_volumes_snapshots.VolumesSnapshotTestJSON.test_snapshot_backup[id-bbcfa285-af7f-479e-8c1a-8c34fc16543c]
+    reason: Cinder backup is disabled
